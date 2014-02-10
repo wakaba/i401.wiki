@@ -45,5 +45,8 @@ NullPointerException=ガッ
 正=下
 姉=姉|妹|義母
 
+暑い=骨が溶けてるみてぇだ……
+熱い=骨が溶けてるみてぇだ……
+
 # This work is licensed under a Creative Commons Attribution-ShareAlike 3.0 Unported License <http://creativecommons.org/licenses/by-sa/3.0/deed>.
 ```
