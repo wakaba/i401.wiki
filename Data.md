@@ -39,5 +39,11 @@ NullPointerException=ガッ
 笑顔=飛翔
 飛翔=笑顔
 
+下=林
+林=明
+明=正
+正=下
+姉=姉
+
 # This work is licensed under a Creative Commons Attribution-ShareAlike 3.0 Unported License <http://creativecommons.org/licenses/by-sa/3.0/deed>.
 ```
