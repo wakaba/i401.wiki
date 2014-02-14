@@ -9,8 +9,8 @@ NullPointerException=ガッ
 あっちむいて=↑|↓|←|→
 あっち向いて=↑|↓|←|→
 ゆっくり=ゆっくりしていってね!
-wwww=草っwww不可避wwwwwwwwwwwww
-ｗｗｗｗ=草っwww不可避wwwwwwwwwwwww
+wwww=草っwww不可避wwwwwwwwwwwww|wwwwwwwwwっw|うけるwwwww
+ｗｗｗｗ=草っwww不可避wwwwwwwwwwwww|wwwwwwwwwww
 
 せやな=せやな|せやろか|せやかて工藤
 せやろか=せやろか|せやな
