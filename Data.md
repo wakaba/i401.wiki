@@ -87,7 +87,10 @@ SAN値=(／・ω・)／ピンチ!
 暑い=骨が溶けてるみてぇだ……
 熱い=骨が溶けてるみてぇだ……
 
-おなかすいた=からあげ|餃子|焼き芋|ラーメン|カレー|カツカレー|がまんしろ
+おなかすいた=からあげ|餃子|焼き芋|ラーメン|カレー|カツカレー|納豆ごはん|おにぎり|焼肉|がまんしろ
+おやつ食べたい=シュークリーム|モンブラン|スイートポテト|ばかうけ食べてろ
+シュークリーム=シュークリーム分が不足してきた
+
 
 # This work is licensed under a Creative Commons Attribution-ShareAlike 3.0 Unported License <http://creativecommons.org/licenses/by-sa/3.0/deed>.
 ```
