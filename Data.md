@@ -11,6 +11,7 @@ NullPointerException=ガッ
 ゆっくり=ゆっくりしていってね!
 wwww=草っwww不可避wwwwwwwwwwwww|wwwwwwwwwっw|うけるwwwww
 ｗｗｗｗ=草っwww不可避wwwwwwwwwwwww|wwwwwwwwwww
+ええやん=それめっちゃええやん|それいいね(指)|せやな|ええやん|せやな|せやろか
 
 せやな=せやな|せやろか|せやかて工藤
 せやろか=せやろか|せやな
