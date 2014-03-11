@@ -103,7 +103,7 @@ SAN値=(／・ω・)／ピンチ!
 きのこ=この先生きのこるには|たけのこ|しいたけ|しめじ
 たけのこ=きのこ
 
-ぽく=ぽくぽく|ぽくぽくしてる?|https://twitter.com/swimy1113/status/432073923585261568/photo/1
+ぽく=ぽくぽく|ぽくぽくしてる?|https://twitter.com/swimy1113/status/432073923585261568/photo/1|http://hitode909.hatenablog.com/entry/2014/03/11/134637
 下=林
 林=明
 明=正
