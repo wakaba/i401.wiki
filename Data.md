@@ -131,5 +131,8 @@ nobuo会=ラーメン|お好み焼き|ピザ|カツ丼|焼きそば|つけペヤ
 おやつ食べたい=アルフォート|味サロン|きのこの山|たけのこの里|パイの実|ぼんち辛子明太子揚げせん|アンパンマングミ|ばかうけ食べてろ
 シュークリーム=シュークリーム分が不足してきた
 
+ティロ=フィナーレ
+円環の理=「逝ってしまったわ、円環の理に導かれて・・・」
+
 # This work is licensed under a Creative Commons Attribution-ShareAlike 3.0 Unported License <http://creativecommons.org/licenses/by-sa/3.0/deed>.
 ```
