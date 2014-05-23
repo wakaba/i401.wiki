@@ -1,1 +1,1 @@
-Welcome to the i401 wiki!
+[[Data]]
