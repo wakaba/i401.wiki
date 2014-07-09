@@ -288,6 +288,7 @@ BBT=私は実はBBTのびーちゃんと仲良しなんです。
 みなぎ=みwなwぎwっwてwきwたwww
 詰んだ=詰んだ詰んだ
 京都の天気=http://htn.to/tTHCNh
+ステンレスシャワーラック=http://www.amazon.co.jp/gp/product/B0018REYSI?tag=pokutuna-22
 
 有給=有給無限!?
 有休=有休無限?!
