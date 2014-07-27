@@ -30,6 +30,7 @@ nemui=(っ=﹏=c) .｡o○ ( ねむいですぅ... )|(っ=﹏=c) .｡o○ ( 眠�
 だがしかし=駄菓子菓子
 Java=癒される～～～|JAVAスクリプト好きです☆
 JS=JavaScript|女子小学生|株式会社JSコーポレーション|日本下水道事業団
+GO=GO is GOD
 ラッキー言語=Perl|Java|JavaScript|JAVAスクリプト|Visual Basic|PASCAL|BASIC|FORTRAN|COBOL|C|C++|C#|D|ひまわり|Smalltalk|bash|awk|sed|バッチファイル (DOS)|Objective-C|HTML|CSS|XML|SGML|SVG|WML|SQL|Prolog|Ruby|Python|Dart|TypeScript|CoffeeScript|JSX|Tcl|Swift|Flower|Go|ドリトル|Mind|Scala|プロデル|機械語|なでしこ|Misa|Cyan|Emacs Lisp|Common Lisp|SML
 バリバリ=やめて!
 行きたい=行きましょう|私も行きたい!
