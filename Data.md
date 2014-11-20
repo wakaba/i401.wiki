@@ -405,7 +405,7 @@ BBT=私は実はBBTのびーちゃんと仲良しなんです。
 円環の理=「逝ってしまったわ、円環の理に導かれて・・・」
 ピザ=ピザでも食ってろデブ|デブでも食ってろピザ
 重:0=デブさんのことマミっていうのやめろよ|デブさんのことヒロっていうのやめろよ|鰻重食べたい|重箱っておいしいですか?
-重要=それは重要そうね|睡眠の重要性!|それ、本当に重要?
+重要:0=それは重要そうね|睡眠の重要性!|それ、本当に重要?
 
 # This work is licensed under a Creative Commons Attribution-ShareAlike 3.0 Unported License <http://creativecommons.org/licenses/by-sa/3.0/deed>.
 ```
