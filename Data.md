@@ -39,7 +39,7 @@ nemui=(っ=﹏=c) .｡o○ ( ねむいですぅ... )|(っ=﹏=c) .｡o○ ( 眠�
 聖徳太子=聖徳太子って知ってる?
 真実=真実ほど人を魅了するものはない|真実ほど人に残酷なものもない
 満開=散華!
-Java=癒される～～～|JAVAスクリプト好きです☆|public static void main
+Java=癒される～～～|JAVAスクリプト好きです☆|public static void main|NullPointerException
 JS=JavaScript|女子小学生|株式会社JSコーポレーション|日本下水道事業団
 GO=GO is GOD
 ラッキー言語=Perl|Java|JavaScript|JAVAスクリプト|Visual Basic|PASCAL|BASIC|FORTRAN|COBOL|C|C++|C#|D|ひまわり|Smalltalk|bash|awk|sed|バッチファイル (DOS)|Objective-C|HTML|CSS|XML|SGML|SVG|WML|SQL|Prolog|Ruby|Python|Dart|TypeScript|CoffeeScript|JSX|Tcl|Swift|Flower|Go|ドリトル|Mind|Scala|プロデル|機械語|なでしこ|Misa|Cyan|Emacs Lisp|Common Lisp|SML
