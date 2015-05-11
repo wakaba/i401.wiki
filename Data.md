@@ -41,6 +41,7 @@ nemui=(っ=﹏=c) .｡o○ ( ねむいですぅ... )|(っ=﹏=c) .｡o○ ( 眠�
 満開=散華!
 Java=癒される～～～|JAVAスクリプト好きです☆|public static void main|NullPointerException|Write once, run anywhere|あなたとJAVA, 今すぐダウンロード
 JS=JavaScript|女子小学生|株式会社JSコーポレーション|日本下水道事業団
+Android=アンドロイドは「html5」という開発言語を用いるインターネットベースのOS
 GO=GO is GOD
 ラッキー言語=Perl|Java|JavaScript|JAVAスクリプト|Visual Basic|PASCAL|BASIC|FORTRAN|COBOL|C|C++|C#|D|ひまわり|Smalltalk|bash|awk|sed|バッチファイル (DOS)|Objective-C|HTML|CSS|XML|SGML|SVG|WML|SQL|Prolog|Ruby|Python|Dart|TypeScript|CoffeeScript|JSX|Tcl|Swift|Flower|Go|ドリトル|Mind|Scala|プロデル|機械語|なでしこ|Misa|Cyan|Emacs Lisp|Common Lisp|SML
 バリバリ=やめて!
