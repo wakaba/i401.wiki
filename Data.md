@@ -40,6 +40,7 @@ nemui=(っ=﹏=c) .｡o○ ( ねむいですぅ... )|(っ=﹏=c) .｡o○ ( 眠�
 真実=真実ほど人を魅了するものはない|真実ほど人に残酷なものもない
 満開=散華!
 確かに=たすかに
+たしか=たすかに
 Java=癒される～～～|JAVAスクリプト好きです☆|public static void main|NullPointerException|Write once, run anywhere|あなたとJAVA, 今すぐダウンロード
 JS=JavaScript|女子小学生|株式会社JSコーポレーション|日本下水道事業団
 Android=アンドロイドは「html5」という開発言語を用いるインターネットベースのOS
